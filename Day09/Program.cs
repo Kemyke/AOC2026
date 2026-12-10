@@ -204,21 +204,13 @@ while (foundNew)
 
 //VisualizeMap(Coordinate.Map);
 ret1 = MapValue(Coordinate.Map);
-
-//var thread = new Thread(() =>
-//{
-    var bb = CheckItem(0, 0);
-    ret2 = MapValue(Coordinate.Map);
-    Console.WriteLine(ret2);
-//}, 128 * 1024 * 1024);
-
-
 //VisualizeMap(Coordinate.Map);
 
 Console.WriteLine(ret1);
 
-//thread.Start();
-//thread.Join();
+var bb = CheckItem(0, 0);
+ret2 = MapValue(Coordinate.Map);
+Console.WriteLine(ret2);
 
 public class Coordinate
 {
